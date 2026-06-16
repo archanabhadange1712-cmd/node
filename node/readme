@@ -1,0 +1,6 @@
+The server is created using Node.js's built-in http module.
+Routing is implemented with a switch statement. 
+HTML and CSS files are served asynchronously using fs.readFile(). 
+A reusable serveFile() function keeps the code modular and avoids duplication. 
+Invalid routes are handled by a custom 404.html page, 
+and server errors return a 500 Internal Server Error response.
